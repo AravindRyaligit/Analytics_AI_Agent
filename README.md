@@ -1,6 +1,6 @@
 # Local AI Data Analyst 📊🤖
 
-A powerful, entirely local-first AI data analyst application. Upload your CSV datasets and chat naturally to generate insights, clean data, compute statistics, and create interactive visualizations—all powered by local LLMs (Llama 3 8B) running via Ollama. 
+A powerful, entirely local-first AI data analyst application. Upload your CSV datasets and chat naturally to generate insights, clean data, compute statistics, and create interactive visualizations, all powered by local LLMs (Llama 3 8B) running via Ollama. 
 
 Your data never leaves your machine.
 
